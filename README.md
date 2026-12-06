@@ -78,7 +78,7 @@ water-quality-prediction/
 
 ## How to run
 ```bash
-git clone https://github.com/<your-username>/water-quality-prediction.git
+git clone https://github.com/shivam-poriya/water-quality-prediction.git
 cd water-quality-prediction
 pip install -r requirements.txt
 jupyter notebook Water_Quality_Prediction.ipynb   # then Kernel → Restart & Run All
